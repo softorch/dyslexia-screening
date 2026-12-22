@@ -168,7 +168,7 @@ def _band_box(band: str, p: float):
 
 def run_app():
     st.set_page_config(page_title="Dyslexia screening model – test interface", layout="wide")
-    st.title("Dyslexia Screening Model – Test Interface")
+    st.title("Nwogu, PhD: Dyslexia Screening Model – Test Interface")
     st.caption("Stacked ensemble model (Nwogu, PhD thesis). " + DISCLAIMER)
     st.warning("Research prototype. The model was trained on Spanish-language data (Dytective) and has not been "
                "validated on Nigerian children; do not use its results to make decisions about individual pupils. "
